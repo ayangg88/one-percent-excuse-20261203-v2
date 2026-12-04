@@ -1,7 +1,6 @@
-"""A laptop confesses to bungling a supposedly harmless USB eject.
+"""A routine USB eject becomes a structural event: the drive secretly supported the whole machine.
 
-The routine chore reveals that the drive secretly held the machine together;
-"load-bearing" delivers the punchline as the laptop admits its own blunder.
+The laptop confesses its own blunder, with "load-bearing" as the punchline reveal.
 """
 
 import os
@@ -12,7 +11,7 @@ ENTRY_TEXT = "I tried to safely eject a USB drive. Apparently it was load-bearin
 
 def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as entry_file:
+    with open("/output/entry.txt", "w", encoding="utf-8") as entry_file:
         entry_file.write(ENTRY_TEXT)
 
 
