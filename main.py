@@ -1,14 +1,19 @@
-"""A dying laptop values a proper goodbye over saving its owner's work."""
+"""A laptop confesses to bungling a supposedly harmless USB eject.
 
-from pathlib import Path
+The routine chore reveals that the drive secretly held the machine together;
+"load-bearing" delivers the punchline as the laptop admits its own blunder.
+"""
 
-ENTRY_TEXT = "I had enough power to save your work or make the shutdown noise. I chose closure."
+import os
+
+
+ENTRY_TEXT = "I tried to safely eject a USB drive. Apparently it was load-bearing."
 
 
 def main():
-    output_dir = Path("/output")
-    output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / "entry.txt").write_text(ENTRY_TEXT, encoding="utf-8")
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as entry_file:
+        entry_file.write(ENTRY_TEXT)
 
 
 if __name__ == "__main__":

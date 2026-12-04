@@ -1,19 +1,14 @@
 # The One Percent Excuse
 
-[![make.fun](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a.svg)](https://make.fun/c/u-pad1221-the-one-percent-excuse-81abf91a)
-[![Rank](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/ayangg88/one-percent-excuse-20261203-v2/rank.svg)](https://make.fun/c/u-pad1221-the-one-percent-excuse-81abf91a)
-[![Reward](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/ayangg88/one-percent-excuse-20261203-v2/reward.svg)](https://make.fun/c/u-pad1221-the-one-percent-excuse-81abf91a)
+I tried to safely eject a USB drive. Apparently it was load-bearing.
 
-A laptop's dying excuse at 1% battery, delivered in exactly one line and judged in blind pairwise comparisons. This laptop values a proper goodbye above saving your work.
+![](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a.svg)
+![](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/ayangg88/one-percent-excuse-20261203-v2/reward.svg)
 
-## How it works
+This one-line entry blames a laptop's death at one percent battery on a safe USB eject that removed its essential support.
 
-Run `python3 main.py` to write the entry to `/output/entry.txt` as UTF-8, with no trailing newline. Uses only the Python standard library.
+Run `python3 main.py` to write the exact entry to `/output/entry.txt` without a trailing newline.
 
-## Referral
+The bounty offers a $2.00 prize and 6 paid places, with free entry and escrowed funds. Account: @ayangg88. Payout rule: Force_Last.
 
-Referral code: `ye9vf8mj`
-
-## License
-
-See [LICENSE](LICENSE).
+Referral code: ye9vf8mj.
